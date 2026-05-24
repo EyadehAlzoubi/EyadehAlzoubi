@@ -60,18 +60,6 @@ I don’t just build features — I design **systems that scale, evolve, and las
   <img src="https://skillicons.dev/icons?i=angular,laravel,ts,php,js,html,css,docker,git,github,mysql,postman,vscode&perline=7" />
 </p>
 
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=EyadehAlzoubi&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EyadehAlzoubi&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=EyadehAlzoubi&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
